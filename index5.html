@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Retornar Números Pares</title>
+</head>
+<body>
+
+<h2>Mostrar Números Pares</h2>
+
+<input type="text" id="numeros" placeholder="Ex: 1,2,3,4,5,6">
+<br><br>
+
+<button onclick="mostrarPares()">Mostrar Pares</button>
+
+<p id="resultado"></p>
+
+<script>
+
+    function retornarPares(array) {
+        return array.filter(numero => numero % 2 === 0);
+    }
+
+    function mostrarPares() {
+        let entrada = document.getElementById("numeros").value;
+
+        let lista = entrada.split(",").map(Number);
+
+        let pares = retornarPares(lista);
+
+        document.getElementById("resultado").innerText =
+            "Números pares: " + pares.join(", ");
+    }
+
+</script>
+
+</body>
+</html>

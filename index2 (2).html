@@ -1,0 +1,36 @@
+<!--Campo de interação-->
+    <h2>Fatorial</h2>
+
+    <input type="number" id="numero" placeholder="Digite um número">
+    <br><br>
+
+    <button onclick="calcularFatorial()">Calcular Fatorial</button>
+
+    <p id="resultadoFatorial"></p>
+
+<script>
+   
+    function fatorial(n) {
+        let resultado = 1;
+
+        for (let i = 1; i <= n; i++) {
+            resultado *= i;
+        }
+
+        return resultado;
+    }
+
+    function calcularFatorial() {
+        let num = Number(document.getElementById("numero").value);
+        let resultado = fatorial(num);
+
+        document.getElementById("resultadoFatorial").innerText =
+            "Resultado do fatorial: " + resultado;
+    }
+
+</script>
+    </script>
+
+</body>
+</html>
+</script>

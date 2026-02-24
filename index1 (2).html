@@ -1,0 +1,29 @@
+<h2>Contar Vogais</h2>
+    <input type="text" id="texto" placeholder="Digite um texto">
+    <br><br>
+    <button onclick="calcularVogais()">Contar Vogais</button>
+    <p id="resultadoVogais"></p>
+
+    <script>
+
+        function contarVogais(texto) {
+            let contador = 0;
+            let vogais = "aeiouAEIOU";
+            for (let i = 0; i < texto.length; i++) {
+                if (vogais.includes(texto[i])) {
+                    contador++;
+                }
+            }
+            return contador;
+        }
+
+        function calcularVogais() {
+            let texto = document.getElementById("texto").value;
+            let totalVogais = contarVogais(texto);
+            document.getElementById("resultadoVogais").innerText =
+                "Quantidade de vogais: " + totalVogais;
+        }
+    </script>
+
+</body>
+</html>

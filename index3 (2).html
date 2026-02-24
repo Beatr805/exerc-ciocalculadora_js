@@ -1,0 +1,18 @@
+<h2>Converter Celsius para Fahrenheit</h2>
+    <input type="number" id="celsius" placeholder="Digite a temperatura em °C">
+    <br><br>
+    <button onclick="converterCelsius()">Converter</button>
+    <p id="resultadoFahrenheit"></p>
+    
+<script>
+    function converterCelsius() {
+            let c = Number(document.getElementById("celsius").value);
+            let f = (c * 9/5) + 32;
+            document.getElementById("resultadoFahrenheit").innerText =
+                c + "°C = " + f.toFixed(2) + "°F";
+        }
+
+    </script>
+
+</body>
+</html>
